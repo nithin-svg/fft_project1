@@ -1,0 +1,32 @@
+<html>
+<head>
+  <title>Login | Saffron Table</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="loginPage" class="login-page">
+    <form id="loginForm" class="login-box" novalidate>
+      <h2 id="formTitle">Sign In</h2>
+      <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+        <button type="button" id="signInTab" class="auth-tab active" role="tab" aria-selected="true">Sign In</button>
+        <button type="button" id="signUpTab" class="auth-tab" role="tab" aria-selected="false">Sign Up</button>
+      </div>
+      <p class="login-note" id="loginNote">Enter your username and password to sign in.</p>
+      <label>Username
+        <input type="text" id="username" placeholder="Enter username" required />
+      </label>
+      <label>Password
+        <input type="password" id="password" placeholder="Enter password" required />
+      </label>
+      <label id="confirmWrap" class="hidden">Confirm Password
+        <input type="password" id="confirmPassword" placeholder="Confirm password" />
+      </label>
+      <button type="submit" id="submitBtn" class="btn login-btn">Sign In</button>
+      <button type="button" id="forgotBtn" class="forgot-btn">Forgot Password?</button>
+      <p id="loginMsg" class="login-msg" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <script src="login.js"></script>
+</body>
+</html>

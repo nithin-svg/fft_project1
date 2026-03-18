@@ -1,0 +1,249 @@
+<html>
+<head>
+  <title>Saffron Table | Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top" id="home">
+    <nav class="nav wrap">
+      <a href="#home" class="logo">
+        <img src="i1.jpg" alt="Saffron Table logo" class="logo-img" />
+        <span class="logo-text">Saffron Table</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menuList">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="menu" id="menuList">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#book">Reservation</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button type="button" id="logoutBtn" class="logout-btn">Logout</button></li>
+      </ul>
+    </nav>
+
+    <section class="hero wrap">
+      <p class="tag">Fine Dining, Warm Memories</p>
+      <h1>Fresh flavors crafted every day.</h1>
+      <p class="sub">Welcome to Saffron Table, where authentic taste, elegant space, and heartfelt service come together.</p>
+      <a href="#book" class="btn">Book a Table</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="sec wrap about" id="about">
+      <div>
+        <h2>About Us</h2>
+        <p>
+          Saffron Table is a family-owned restaurant known for seasonal ingredients, handcrafted dishes, and a cozy dining atmosphere.
+          Whether you are visiting for lunch, dinner, or a celebration, we make every meal special.
+        </p>
+        <div class="card">
+          <p><strong>Address:</strong> 45 MG Road, Bengaluru, Karnataka 560001</p>
+          <p><strong>Phone:</strong> +91 (80) 5555-0189</p>
+          <p><strong>Hours:</strong> Mon-Fri 11:00 AM - 10:00 PM | Sat-Sun 9:00 AM - 11:00 PM</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Location</h3>
+        <p>We are located in Bengaluru, Karnataka, close to the city center for easy access.</p>
+        <p>Landmark: Near Brigade Road.</p>
+      </div>
+    </section>
+
+    <section class="sec menu-sec" id="menu">
+      <div class="wrap">
+        <h2>Our Menu</h2>
+        <p class="intro">Browse by category to find your favorites.</p>
+
+        <div class="filters">
+          <button class="fbtn active" data-filter="all">All</button>
+          <button class="fbtn" data-filter="starters">Starters</button>
+          <button class="fbtn" data-filter="main">Main Course</button>
+          <button class="fbtn" data-filter="desserts">Desserts</button>
+          <button class="fbtn" data-filter="beverages">Beverages</button>
+        </div>
+
+        <div class="menu-list">
+          <article class="menu-card" data-category="starters">
+            <img src="im1.avif" alt="Garden salad" />
+            <div>
+              <h3>Garden Salad</h3>
+              <p>Fresh greens, olives, cherry tomatoes, and citrus dressing.</p>
+              <span class="price">₹299</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="starters">
+            <img src="im2.avif" alt="Crispy spring rolls" />
+            <div>
+              <h3>Crispy Spring Rolls</h3>
+              <p>Golden vegetable rolls served with sweet chili dip.</p>
+              <span class="price">₹279</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="main">
+            <img src="im3.avif" alt="Grilled chicken steak" />
+            <div>
+              <h3>Grilled Chicken Steak</h3>
+              <p>Herb-marinated chicken with mashed potatoes and vegetables.</p>
+              <span class="price">₹549</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="main">
+            <img src="im4.avif" alt="Seafood pasta" />
+            <div>
+              <h3>Seafood Pasta</h3>
+              <p>Classic linguine tossed with shrimp, garlic, and tomato sauce.</p>
+              <span class="price">₹599</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="desserts">
+            <img src="im5.avif" alt="Chocolate lava cake" />
+            <div>
+              <h3>Chocolate Lava Cake</h3>
+              <p>Warm chocolate center with vanilla bean ice cream.</p>
+              <span class="price">₹259</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="desserts">
+            <img src="im6.avif" alt="Berry cheesecake" />
+            <div>
+              <h3>Berry Cheesecake</h3>
+              <p>Silky cream cheesecake topped with seasonal berries.</p>
+              <span class="price">₹289</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="beverages">
+            <img src="im7.avif" alt="Fresh orange juice" />
+            <div>
+              <h3>Fresh Orange Juice</h3>
+              <p>Cold-pressed oranges with no added sugar.</p>
+              <span class="price">₹255</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="beverages">
+            <img src="im8.avif" alt="Iced coffee" />
+            <div>
+              <h3>Iced Coffee</h3>
+              <p>House blend coffee served over ice with cream.</p>
+              <span class="price">₹260</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec wrap offers" id="offers">
+      <h2>Special Offers</h2>
+      <div class="offer-list">
+        <article>
+          <h3>Chef's Special</h3>
+          <p>Truffle Mushroom Risotto with parmesan crisp.</p>
+        </article>
+        <article>
+          <h3>Today's Special</h3>
+          <p>Wood-fired salmon with lemon herb butter.</p>
+        </article>
+        <article>
+          <h3>Weekend Offer</h3>
+          <p>Family Combo: 20% off on 4 main dishes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec wrap" id="book">
+      <h2>Reservation</h2>
+      <p class="intro">Reserve your table in a few seconds.</p>
+      <form id="bookForm" class="form" novalidate>
+        <div class="form-list">
+          <label>Name
+            <input type="text" name="name" required placeholder="Your full name" />
+          </label>
+          <label>Phone Number
+            <input type="tel" name="phone" required placeholder="e.g. +91 996******3" />
+          </label>
+          <label>Email
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>Number of Guests
+            <input type="number" name="guests" required min="1" max="20" placeholder="2" />
+          </label>
+          <label>Date
+            <input type="date" name="date" required />
+          </label>
+          <label>Time
+            <input type="time" name="time" required />
+          </label>
+        </div>
+        <label>Special Request (Optional)
+          <textarea name="request" rows="4" placeholder="Any seating preference or celebration note"></textarea>
+        </label>
+        <button type="submit" class="btn">Confirm Reservation</button>
+        <p id="msg" class="msg" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="sec reviews" id="reviews">
+      <div class="wrap">
+        <h2>Customer Reviews</h2>
+        <div class="review-list">
+          <article>
+            <p class="stars">&#9733; &#9733; &#9733; &#9733; &#9733;</p>
+            <p>"Great food and quick service!"</p>
+            <span>- Shourya.</span>
+          </article>
+          <article>
+            <p class="stars">&#9733; &#9733; &#9733; &#9733; &#9733;</p>
+            <p>"The desserts are amazing and the staff is very friendly."</p>
+            <span>- Harshan S.</span>
+          </article>
+          <article>
+            <p class="stars">&#9733; &#9733; &#9733; &#9733; &#9734;</p>
+            <p>"Perfect ambiance for family dinners."</p>
+            <span>- Tin Tin.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec wrap" id="gallery">
+      <h2>Image Gallery</h2>
+      <div class="gallery-list">
+        <img src="img_1.avif" alt="Restaurant interior" />
+        <img src="img_2.avif" alt="Food platter" />
+        <img src="img_3.avif" alt="Dining area" />
+        <img src="img_4.avif" alt="Elegant table setup" />
+        <img src="img_5.avif" alt="Chef plating dish" />
+        <img src="img_6.avif" alt="Guests enjoying dinner" />
+      </div>
+    </section>
+
+    <section class="sec wrap contact" id="contact">
+      <h2>Contact</h2>
+      <p>Email: hello@saffrontable.com</p>
+      <p>Phone: +91 (80) 5555-0189</p>
+      <p>Address: 45 MG Road, Bengaluru, Karnataka 560001</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
